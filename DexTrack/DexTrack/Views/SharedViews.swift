@@ -39,7 +39,7 @@ struct RequestInfo: View {
     let endpoint: String
     var body: some View {
         VStack(alignment: .leading, spacing: 5) {
-            Text("GET · HTTP 200").font(.caption.bold()).foregroundStyle(.green)
+            Text("GET · Successful response").font(.caption.bold()).foregroundStyle(.green)
             Text(endpoint).font(.caption2.monospaced()).textSelection(.enabled)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
